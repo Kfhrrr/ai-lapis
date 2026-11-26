@@ -3,7 +3,7 @@
 ## Permasalahan yang Diselesaikan oleh Model AI
 
 ### Latar Belakang Masalah Bisnis
-**Lapis Labu Samarinda** adalah UMKM di bidang kuliner yang telah beroperasi sejak tahun 2016[cite: 32]. Dalam menjalankan operasional harian, UMKM ini menghadapi kendala utama pada pengelolaan keuangan karena pencatatan pengeluaran masih dilakukan secara manual dan bergantung pada nota pembelian fisik yang sering terselip atau hilang, serta kerap terlupa dicatat saat jam kerja sedang padat[cite: 32]. Akibatnya, Pemilik UMKM (Ibu Oktifani Puji Fitriani) tidak memiliki data pengeluaran yang lengkap dan akurat secara *real-time*, sehingga margin keuntungan usaha sulit dipantau dan dijaga[cite: 32].
+**Lapis Labu Samarinda** adalah UMKM di bidang kuliner yang telah beroperasi sejak tahun 2016. Dalam menjalankan operasional harian, UMKM ini menghadapi kendala utama pada pengelolaan keuangan karena pencatatan pengeluaran masih dilakukan secara manual dan bergantung pada nota pembelian fisik yang sering terselip atau hilang, serta kerap terlupa dicatat saat jam kerja sedang padat. Akibatnya, Pemilik UMKM (Ibu Oktifani Puji Fitriani) tidak memiliki data pengeluaran yang lengkap dan akurat secara *real-time*, sehingga margin keuntungan usaha sulit dipantau dan dijaga.
 
 ### Peran dan Masalah yang Diselesaikan oleh Model AI
 Untuk mempercepat alur pencatatan pengeluaran operasional agar selesai di bawah 90 detik per transaksi serta meminimalkan kesalahan input manual, sistem mengintegrasikan dua komponen AI yang saling terhubung dalam satu alur kerja:
@@ -14,4 +14,4 @@ Untuk mempercepat alur pencatatan pengeluaran operasional agar selesai di bawah 
 
 2. **Model AI Pembacaan Nota / OCR (*Fitur Pendukung API Generatif*):**
    * **Masalah yang diselesaikan:** Memangkas waktu dan risiko kesalahan ketik (*human error*) saat menyalin data dari struk belanja kertas ke sistem secara manual.
-   * **Solusi AI:** Memanfaatkan layanan API model generatif multimodal (Gemini API) yang diawali dengan *image preprocessing* untuk membaca foto nota pembelian operasional dan mengekstraksi informasi teks item belanja, tanggal transaksi, serta total nominal secara otomatis sebelum diteruskan ke model klasifikasi kategori[cite: 32, 34, 35, 36, 42, 51].
+   * **Solusi AI:** Memanfaatkan layanan API model generatif multimodal (Gemini API) yang diawali dengan *image preprocessing* untuk membaca foto nota pembelian operasional dan mengekstraksi informasi teks item belanja, tanggal transaksi, serta total nominal secara otomatis sebelum diteruskan ke model klasifikasi kategori.
